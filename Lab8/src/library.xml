@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="1" total="5" available="3">
+        <title>Java Programming</title>
+        <author>James Gosling</author>
+        <year>2020</year>
+        <price>49.99</price>
+        <category>programming</category>
+    </book>
+    <book id="2" total="4" available="2">
+        <title>Design Patterns</title>
+        <author>Erich Gamma</author>
+        <year>1994</year>
+        <price>39.99</price>
+        <category>computer-science</category>
+    </book>
+    <book id="3" total="6" available="6">
+        <title>The Java Language Specification</title>
+        <author>James Gosling</author>
+        <year>2021</year>
+        <price>54.50</price>
+        <category>programming</category>
+    </book>
+    <book id="4" total="3" available="1">
+        <title>Effective Java</title>
+        <author>Joshua Bloch</author>
+        <year>2018</year>
+        <price>45.00</price>
+        <category>programming</category>
+    </book>
+    <book id="5" total="5" available="4">
+        <title>Java Concurrency in Practice</title>
+        <author>Joshua Bloch</author>
+        <year>2006</year>
+        <price>42.00</price>
+        <category>programming</category>
+    </book>
+    <book id="6" total="2" available="0">
+        <title>Java Puzzlers</title>
+        <author>Joshua Bloch</author>
+        <year>2005</year>
+        <price>34.99</price>
+        <category>programming</category>
+    </book>
+    <book id="7" total="7" available="5">
+        <title>Clean Code</title>
+        <author>Robert Martin</author>
+        <year>2008</year>
+        <price>38.50</price>
+        <category>software-engineering</category>
+    </book>
+    <book id="8" total="4" available="4">
+        <title>Clean Architecture</title>
+        <author>Robert Martin</author>
+        <year>2017</year>
+        <price>41.20</price>
+        <category>software-engineering</category>
+    </book>
+    <book id="9" total="3" available="2">
+        <title>The Clean Coder</title>
+        <author>Robert Martin</author>
+        <year>2011</year>
+        <price>36.00</price>
+        <category>software-engineering</category>
+    </book>
+    <book id="10" total="5" available="5">
+        <title>Refactoring</title>
+        <author>Martin Fowler</author>
+        <year>2018</year>
+        <price>47.99</price>
+        <category>software-engineering</category>
+    </book>
+    <book id="11" total="3" available="1">
+        <title>Patterns of Enterprise Application Architecture</title>
+        <author>Martin Fowler</author>
+        <year>2002</year>
+        <price>51.00</price>
+        <category>architecture</category>
+    </book>
+    <book id="12" total="4" available="3">
+        <title>Introduction to Algorithms</title>
+        <author>Thomas Cormen</author>
+        <year>2009</year>
+        <price>65.00</price>
+        <category>algorithms</category>
+    </book>
+    <book id="13" total="6" available="6">
+        <title>Algorithms Unlocked</title>
+        <author>Thomas Cormen</author>
+        <year>2013</year>
+        <price>29.99</price>
+        <category>algorithms</category>
+    </book>
+    <book id="14" total="8" available="7">
+        <title>Head First Java</title>
+        <author>Kathy Sierra</author>
+        <year>2022</year>
+        <price>44.99</price>
+        <category>programming</category>
+    </book>
+    <book id="15" total="4" available="2">
+        <title>Contributing to Eclipse</title>
+        <author>Erich Gamma</author>
+        <year>2003</year>
+        <price>37.50</price>
+        <category>computer-science</category>
+    </book>
+</library>
